@@ -1,0 +1,5 @@
+﻿class_id,folder_name,disease_name,train_count,test_count,total_count,symptoms
+0,Black Rot,Grape Black Rot (Guignardia bidwellii),1888,472,2360,"Reddish-brown circular leaf lesions that turn black with fruiting bodies"
+1,ESCA,Grapevine Esca (Black Measles),1920,480,2400,"Tiger-stripe leaf discoloration, chlorotic and necrotic interveinal patches"
+2,Healthy,Healthy Grape Leaves,1692,423,2115,"Uniform green pigmentation, intact leaf margins, no fungal lesions"
+3,Leaf Blight,Grape Leaf Blight (Pseudocercospora cladosporioides),1722,430,2152,"Small olive-green to brown irregular necrotic spots that coalesce"

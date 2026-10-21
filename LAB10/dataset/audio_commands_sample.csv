@@ -1,0 +1,11 @@
+﻿clip_id,label,sampling_rate_hz,duration_sec,waveform_type,primary_frequency_hz,description
+0,yes,16000,1.0,speech,440,"Spoken affirmative keyword 'yes'"
+1,no,16000,1.0,speech,350,"Spoken negative keyword 'no'"
+2,up,16000,1.0,speech,520,"Spoken directional keyword 'up'"
+3,down,16000,1.0,speech,280,"Spoken directional keyword 'down'"
+4,left,16000,1.0,speech,380,"Spoken directional keyword 'left'"
+5,right,16000,1.0,speech,410,"Spoken directional keyword 'right'"
+6,on,16000,1.0,speech,480,"Spoken command keyword 'on'"
+7,off,16000,1.0,speech,310,"Spoken command keyword 'off'"
+8,stop,16000,1.0,speech,460,"Spoken command keyword 'stop'"
+9,go,16000,1.0,speech,390,"Spoken command keyword 'go'"

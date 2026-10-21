@@ -1,0 +1,11 @@
+﻿class_id,class_name,category_type,train_samples,test_samples,total_samples
+0,airplane,Transport / Vehicle,5000,1000,6000
+1,automobile,Transport / Vehicle,5000,1000,6000
+2,bird,Living / Animal,5000,1000,6000
+3,cat,Living / Animal,5000,1000,6000
+4,deer,Living / Animal,5000,1000,6000
+5,dog,Living / Animal,5000,1000,6000
+6,frog,Living / Animal,5000,1000,6000
+7,horse,Living / Animal,5000,1000,6000
+8,ship,Transport / Vehicle,5000,1000,6000
+9,truck,Transport / Vehicle,5000,1000,6000
