@@ -69,19 +69,36 @@ This repository encapsulates the full semester practical curriculum designed to 
 
 ## 🗺️ Deep Learning Evolution Roadmap
 
-The 10 assignments follow a deliberate pedagogical progression:
+The 10 assignments follow a deliberate pedagogical progression from fundamental gradient optimization to state-of-the-art multimodal Foundation Models:
 
 ```mermaid
-flowchart LR
-    A["Lab 1<br/>TF/Keras Setup"] --> B["Lab 2<br/>Dense MLP"]
-    B --> C["Lab 3<br/>Backprop Calculus"]
-    C --> D["Lab 4<br/>LSTM Time-Series"]
-    D --> E["Lab 5<br/>RNN vs LSTM vs GRU"]
-    E --> F["Lab 6<br/>2D Deep CNN"]
-    F --> G["Lab 7<br/>Transfer Learning"]
-    G --> H["Lab 8<br/>BERT Transformer"]
-    H --> I["Lab 9<br/>ViT vs CNN"]
-    I --> J["Lab 10<br/>Speech STT & TTS"]
+graph TD
+    subgraph S1["Phase 1: Foundations & Optimization"]
+        A["Lab 1: TF & Keras Setup"] --> B["Lab 2: Dense MLP Classifier"]
+        B --> C["Lab 3: Backprop & Learning Rates"]
+    end
+
+    subgraph S2["Phase 2: Sequential & Temporal Models"]
+        C --> D["Lab 4: LSTM Stock Forecasting"]
+        D --> E["Lab 5: RNN vs LSTM vs GRU"]
+    end
+
+    subgraph S3["Phase 3: Computer Vision & Transfer Learning"]
+        E --> F["Lab 6: 2D Deep CNN"]
+        F --> G["Lab 7: Transfer Learning on GPU"]
+    end
+
+    subgraph S4["Phase 4: Attention, Transformers & Multimodal AI"]
+        G --> H["Lab 8: Pretrained BERT NLP"]
+        H --> I["Lab 9: Vision Transformer vs CNN"]
+        I --> J["Lab 10: Speech STT & TTS Pipeline"]
+    end
+```
+
+```
+[Lab 1: TF/Keras Setup] ➔ [Lab 2: Dense MLP] ➔ [Lab 3: Backprop Calculus] ➔ [Lab 4: LSTM Time-Series] ➔ [Lab 5: RNN/LSTM/GRU]
+                                                                                                               │
+[Lab 10: Speech STT & TTS] ◄── [Lab 9: ViT vs CNN] ◄── [Lab 8: BERT Transformer] ◄── [Lab 7: Transfer Learning] ◄──────┘
 ```
 
 ---
