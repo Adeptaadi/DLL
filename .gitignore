@@ -2,3 +2,7 @@ DLL/
 .vscode/
 original Data/
 DLL_WSL/.ipynb_checkpoints/
+LAB9/data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
